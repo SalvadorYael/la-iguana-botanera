@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>La Iguana Botanera - Login</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<h1>La Iguana Botanera</h1>
+
+<select id="rol">
+    <option value="mesero">Mesero</option>
+    <option value="cajero">Cajero</option>
+    <option value="cocina">Cocinero</option>
+    <option value="admin">Administrador</option>
+</select>
+
+<button onclick="entrar()">Entrar</button>
+
+<script>
+function entrar(){
+    let rol = document.getElementById("rol").value;
+    window.location.href = rol + ".html";
+}
+</script>
+
+</body>
+</html>

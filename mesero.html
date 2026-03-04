@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mesero</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<div class="header">
+    <h1>LA IGUANA BOTANERA</h1>
+    <div class="subtitulo">Panel Mesero</div>
+</div>
+
+<div class="contenedor">
+
+<div class="seccion">
+    <h3>Datos del Pedido</h3>
+
+    <input type="text" id="meseroNombre" placeholder="Nombre del Mesero">
+    <br><br>
+    <input type="text" id="clienteNombre" placeholder="Nombre del Cliente">
+    <br><br>
+    <input type="number" id="mesa" placeholder="Número de Mesa">
+</div>
+
+<div id="menuCompleto"></div>
+
+<div class="seccion">
+    <h3>Pedido Actual</h3>
+    <div id="pedidoActual"></div>
+    <div class="total">Total: $<span id="total">0</span></div>
+</div>
+
+<button onclick="enviarPedido()">Enviar a Cocina</button>
+
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/mesero.js"></script>
+
+</body>
+</html>
